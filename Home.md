@@ -24,7 +24,7 @@ This wiki provides documentation for the various components of the Easy_robot pr
 
 ### Arduino
 
-- [Remote Control Packet (full_packets.ino)](Remote-Control-Packet-full_packets.ino.md)
+- [Remote Control Packet (full_packets.ino)](https://github.com/MK040412/Easy_robot/wiki/Remote-Control-Packet-(full_packets.ino))
 
 
 This wiki contains detailed documentation for the `Easy_robot` project.
