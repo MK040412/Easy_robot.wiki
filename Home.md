@@ -21,6 +21,7 @@ This wiki provides documentation for the various components of the Easy_robot pr
 - [StartPlatformBehave](StartPlatformBehave.md)
 - [TimerBehave](TimerBehave.md)
 - [gravityBehave](gravityBehave.md)
+- [positionTracker](positionTracker.md)
 
 ### Arduino
 
