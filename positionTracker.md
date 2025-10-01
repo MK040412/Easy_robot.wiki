@@ -16,14 +16,14 @@ This script records the robot's position at regular intervals during gameplay an
 
 ### References
 
-- **`public Rigidbody rb`**: Reference to the robot's Rigidbody component for position tracking.
+- **`public Rigidbody rb`**: Reference to the spacecraft's Rigidbody component for position tracking.
 - **`public TimerBehave timerBehave`**: Reference to the TimerBehave component to detect game start/end and retrieve completion time.
 
 ---
 
 ## Private Variables
 
-- **`private List<Vector2> recordedPositions`**: Stores all recorded 2D positions (x, z coordinates).
+- **`private List<Vector2> recordedPositions`**: Stores all recorded 2D positions (x, y coordinates).
 - **`private float recordTimer`**: Internal timer for tracking when to record the next position.
 - **`private bool isTracking`**: Flag indicating whether position recording is currently active.
 
@@ -40,7 +40,7 @@ This script records the robot's position at regular intervals during gameplay an
 
 #### Recording
 
-- **`private void RecordPosition()`**: Records the current position (x, z) of the robot. Stops recording if `maxRecordedPositions` is reached.
+- **`private void RecordPosition()`**: Records the current position (x, y) of the robot. Stops recording if `maxRecordedPositions` is reached.
 
 #### Distance Calculation
 
